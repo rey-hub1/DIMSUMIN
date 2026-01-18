@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Dimsumin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#ff7e00', // Vibrant Orange
+              'primary-dark': '#e67200',
+              surface: '#fffaf5',
+              accent: '#fff3e0',
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+            },
+            animation: {
+              'bounce-subtle': 'bounce-subtle 0.3s ease-in-out',
+              'slide-up': 'slide-up 0.4s cubic-bezier(0.16, 1, 0.3, 1)',
+              'fade-in': 'fade-in 0.2s ease-out',
+              'scale-in': 'scale-in 0.2s cubic-bezier(0.34, 1.56, 0.64, 1)',
+            },
+            keyframes: {
+              'bounce-subtle': {
+                '0%, 100%': { transform: 'scale(1)' },
+                '50%': { transform: 'scale(0.96)' },
+              },
+              'slide-up': {
+                '0%': { transform: 'translateY(100%)' },
+                '100%': { transform: 'translateY(0)' },
+              },
+              'fade-in': {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              'scale-in': {
+                '0%': { transform: 'scale(0.9)', opacity: '0' },
+                '100%': { transform: 'scale(1)', opacity: '1' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+      body { -webkit-tap-highlight-color: transparent; background-color: #ffffff; font-family: 'Inter', sans-serif; }
+      .active-tab-indicator { transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+      .selection-ring { transition: all 0.2s ease; }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/DIMSUMIN/assets/index-Ditm3b7A.js"></script>
+</head>
+  <body>
+    <div id="root"></div>
+</body>
+</html>
