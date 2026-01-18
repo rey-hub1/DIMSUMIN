@@ -1,0 +1,5 @@
+{
+  "name": "Dimsum SMEKDA",
+  "description": "A mobile-first, lightning-fast dimsum ordering app for SMEKDA students. No login, direct WhatsApp checkout.",
+  "requestFramePermissions": []
+}

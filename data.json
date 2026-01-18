@@ -1,0 +1,83 @@
+{
+  "config": {
+    "appName": "Dimsumin",
+    "whatsappNumber": "6281234567890"
+  },
+  "categories": [
+    { "id": "original", "label": "Dimsumin Original" },
+    { "id": "mentai", "label": "Dimsumin Mentai" }
+  ],
+  "addOns": [
+    {
+      "id": "mayo",
+      "name": "Saos Mayo",
+      "price": 0,
+      "image": "https://cdn-icons-png.flaticon.com/512/184/184567.png",
+      "available": true
+    },
+    {
+      "id": "bangkok",
+      "name": "Saos Bangkok",
+      "price": 0,
+      "image": "https://cdn-icons-png.flaticon.com/512/857/857681.png",
+      "available": true
+    }
+  ],
+  "products": [
+    {
+      "id": "orig-3",
+      "name": "Dimsumin Original",
+      "description": "Isi 3 pcs. Ayam udang juicy.",
+      "category": "original",
+      "portion": 3,
+      "price": 10000,
+      "image": "https://picsum.photos/seed/dimsum1/300/300",
+      "available": true,
+      "isBestSeller": true
+    },
+    {
+      "id": "orig-6",
+      "name": "Dimsumin Original",
+      "description": "Isi 6 pcs. Kenyang pas.",
+      "category": "original",
+      "portion": 6,
+      "price": 18000,
+      "image": "https://picsum.photos/seed/dimsum2/300/300",
+      "available": true,
+      "isBestSeller": false
+    },
+    {
+      "id": "orig-10",
+      "name": "Dimsumin Original",
+      "description": "Isi 10 pcs. Buat sharing sekelas.",
+      "category": "original",
+      "portion": 10,
+      "price": 30000,
+      "image": "https://picsum.photos/seed/dimsum3/300/300",
+      "available": true,
+      "isBestSeller": false
+    },
+    {
+      "id": "mentai-3",
+      "name": "Dimsumin Mentai",
+      "description": "Isi 3 pcs. Saus mentai bakar.",
+      "category": "mentai",
+      "portion": 3,
+      "price": 12000,
+      "image": "https://picsum.photos/seed/dimsum4/300/300",
+      "available": true,
+      "isBestSeller": true
+    },
+    {
+      "id": "mentai-6",
+      "name": "Dimsumin Mentai",
+      "description": "Isi 6 pcs. Double nikmat.",
+      "category": "mentai",
+      "portion": 6,
+      "price": 22000,
+      "image": "https://picsum.photos/seed/dimsum5/300/300",
+      "available": true,
+      "isBestSeller": false
+    }
+  ]
+}
