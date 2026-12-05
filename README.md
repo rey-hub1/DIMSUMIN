@@ -1,20 +1,20 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Dimsumin
 
-# Run and deploy your AI Studio app
+Katalog dimsum dengan keranjang belanja dan pemesanan melalui WhatsApp. Pembeli bisa mencari menu, memilih tambahan dan jumlah, lalu memilih waktu antar. Saat checkout, aplikasi menyiapkan pesan berisi rincian pesanan untuk dikirim pembeli.
 
-This contains everything you need to run your app locally.
+## Menjalankan secara lokal
 
-View your app in AI Studio: https://ai.studio/apps/drive/13sn03JV7wh2Hc3ZC69hzvyeQryHUhBJl
+Gunakan Node.js 22 dan npm.
 
-## Run Locally
+```bash
+npm ci
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Buka [localhost:3000](http://localhost:3000). Jalankan `npm run build` untuk membuat versi produksi dan `npm run preview` untuk memeriksanya.
 
+Data produk, kategori, dan harga dapat diubah di `data.json`. Tujuan WhatsApp ditentukan oleh `WHATSAPP_NUMBER` di `constants.ts`. Pakai nomor yang kamu kelola sebelum menerbitkan salinan aplikasi atau menguji checkout. Alur katalog dan checkout berjalan tanpa konfigurasi Gemini.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Lisensi
+
+Kode aplikasi asli tersedia di bawah [lisensi MIT](LICENSE). Merek Dimsumin, foto produk, dan aset pihak ketiga dikecualikan dari lisensi ini.
